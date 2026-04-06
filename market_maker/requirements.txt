@@ -1,0 +1,19 @@
+# Broker (modern Alpaca SDK)
+alpaca-py
+
+# Polymarket
+py-clob-client
+eth-account
+
+# Market data
+yfinance
+
+# Data analysis
+pandas
+numpy
+
+# Utilities
+schedule
+python-dotenv
+requests
+loguru
